@@ -1,4 +1,4 @@
-# Recherche et déplace (APK Android)
+# Recherche et déplace
 
 Application Windows Forms (.NET 10) pour retrouver et copier automatiquement des fichiers de plans (`.pdf`, `.dwg`, `.dxf`) à partir d’une liste contenue dans un fichier Excel.
 
